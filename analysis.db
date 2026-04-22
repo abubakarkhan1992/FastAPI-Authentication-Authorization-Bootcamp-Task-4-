@@ -1,0 +1,34 @@
+{
+  "usr-001": [],
+  "usr-002": [],
+  "usr-003": [
+    {
+      "analysis_id": "anl-001",
+      "user_id": "usr-003",
+      "text": "Hello WORLD! This is a TEST.",
+      "analysed_at": "2026-04-22T14:39:57.836901",
+      "word_count": 6,
+      "uppercase_usage": {
+        "count": 11,
+        "characters": [
+          "T",
+          "H",
+          "E",
+          "R",
+          "W",
+          "L",
+          "S",
+          "O",
+          "D"
+        ]
+      },
+      "special_characters": {
+        "count": 2,
+        "characters": [
+          ".",
+          "!"
+        ]
+      }
+    }
+  ]
+}
